@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090711">
+  <title>ZENX AI — Creative Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">Z</span><span>ZENX<span class="purple">AI</span></span></a>
+    <nav><a class="active" href="#studio">Studio</a><a href="#features">Features</a><a href="#plans">Credits</a></nav>
+    <div class="top-actions"><span class="credit-pill"><span class="spark">✦</span><b id="creditCount">200</b> credits</span><button class="login-btn" id="loginBtn">Sign in</button></div>
+  </header>
+  <main>
+    <section class="hero" id="studio">
+      <div class="eyebrow"><span class="pulse"></span> YOUR AI CREATIVE WORKSPACE</div>
+      <h1>Make ideas <span class="gradient-text">come alive.</span></h1>
+      <p class="hero-copy">Create stunning images and cinematic videos with one simple prompt.</p>
+      <div class="studio-card">
+        <div class="studio-head"><div><span class="tiny-label">CREATE SOMETHING</span><h2>What are we making today?</h2></div><span class="demo-tag">EARLY PREVIEW</span></div>
+        <div class="tabs" role="tablist"><button class="tab active" data-mode="video">▣ &nbsp;Video</button><button class="tab" data-mode="image">▧ &nbsp;Image</button></div>
+        <label class="field-label" for="prompt">Describe your idea</label>
+        <textarea id="prompt" rows="4" placeholder="A cinematic shot of a futuristic purple city at night, glowing lights, slow camera movement..."></textarea>
+        <div class="controls">
+          <div class="control"><label for="ratio">Aspect ratio</label><select id="ratio"><option>16:9 Landscape</option><option>9:16 Portrait</option><option>1:1 Square</option></select></div>
+          <div class="control" id="durationControl"><label for="duration">Video duration</label><select id="duration"><option value="60">60 seconds</option><option value="30">30 seconds</option><option value="15">15 seconds</option></select></div>
+          <div class="control"><label for="quality">Quality</label><select id="quality"><option>Standard</option><option>High</option><option>Ultra</option></select></div>
+        </div>
+        <div class="generate-row"><span class="cost-note" id="costNote">Estimated cost: <b>200 credits</b></span><button class="generate-btn" id="generateBtn">✦ &nbsp; Generate <span>→</span></button></div>
+        <p class="notice" id="notice" aria-live="polite">Preview only — connect a generation provider to create real media.</p>
+      </div>
+      <div class="trust-row"><span>✦ Text to video</span><span>✦ Image to video</span><span>✦ AI images</span><span>✦ Creator tools</span></div>
+    </section>
+    <section class="features" id="features"><div class="section-kicker">ONE WORKSPACE. MANY POSSIBILITIES.</div><h2>Your creative toolkit</h2><div class="feature-grid">
+      <article class="feature-card"><div class="feature-icon">▣</div><h3>AI Video</h3><p>Turn text ideas and images into engaging video concepts.</p><span class="coming">PROVIDER INTEGRATION PENDING</span></article>
+      <article class="feature-card"><div class="feature-icon">▧</div><h3>AI Images</h3><p>Explore visual ideas, thumbnails and creative artwork.</p><span class="coming">PROVIDER INTEGRATION PENDING</span></article>
+      <article class="feature-card"><div class="feature-icon">♫</div><h3>Voice & Audio</h3><p>Plan voiceovers, music and sound for your videos.</p><span class="coming">COMING SOON</span></article>
+      <article class="feature-card"><div class="feature-icon">✎</div><h3>Captions & Editing</h3><p>Prepare subtitles, titles and polished creator content.</p><span class="coming">COMING SOON</span></article>
+    </div></section>
+    <section class="credits-section" id="plans"><div><div class="section-kicker">SIMPLE START</div><h2>Start with <span class="gradient-text">200 credits.</span></h2><p>New accounts are planned to receive 200 starter credits. Final credit costs will depend on the connected AI provider and selected quality.</p></div><div class="credit-box"><span class="big-credit">200</span><span>STARTER CREDITS</span><small>Account system not connected yet</small></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">Z</span><span>ZENX<span class="purple">AI</span></span></a><span>Built for creators · Early preview</span></footer>
+  <script src="app.js"></script>
+</body></html>
