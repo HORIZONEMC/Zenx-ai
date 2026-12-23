@@ -4,7 +4,7 @@ const durationControl = document.getElementById("durationControl");
 const costNote = document.getElementById("costNote");
 const promptInput = document.getElementById("prompt");
 const notice = document.getElementById("notice");
-let mode = "video";
+let mode = "image";
 tabs.forEach(tab => tab.addEventListener("click", () => {
   tabs.forEach(item => item.classList.remove("active"));
   tab.classList.add("active");
@@ -14,7 +14,7 @@ tabs.forEach(tab => tab.addEventListener("click", () => {
   promptInput.placeholder = mode === "video"
     ? "A cinematic shot of a futuristic purple city at night, glowing lights, slow camera movement..."
     : "A detailed fantasy landscape with glowing purple flowers under a starry sky...";
-  notice.textContent = "Preview only — connect a generation provider to create real media.";
+  notice.textContent = "Image generation is ready to connect. Configure the Cloudflare Worker URL to create images.";
 }));
 const generateBtn = document.getElementById("generateBtn");
 const imageResult = document.getElementById("imageResult");
@@ -43,7 +43,7 @@ generateBtn.addEventListener("click", async () => {
   imageResult.hidden = true;
 
   try {
-    const response = await fetch(IMAGE_API_URL.replace(/\\/$/, "") + "/api/generate", {
+    const response = await fetch(IMAGE_API_URL + "/api/generate", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ prompt, quality: document.getElementById("quality").value })
