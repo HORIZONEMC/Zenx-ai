@@ -22,16 +22,16 @@
       <p class="hero-copy">Create stunning images and cinematic videos with one simple prompt.</p>
       <div class="studio-card">
         <div class="studio-head"><div><span class="tiny-label">CREATE SOMETHING</span><h2>What are we making today?</h2></div><span class="demo-tag">EARLY PREVIEW</span></div>
-        <div class="tabs" role="tablist"><button class="tab active" data-mode="video">▣ &nbsp;Video</button><button class="tab" data-mode="image">▧ &nbsp;Image</button></div>
+        <div class="tabs" role="tablist"><button class="tab" data-mode="video">▣ &nbsp;Video</button><button class="tab active" data-mode="image">▧ &nbsp;Image</button></div>
         <label class="field-label" for="prompt">Describe your idea</label>
         <textarea id="prompt" rows="4" placeholder="A cinematic shot of a futuristic purple city at night, glowing lights, slow camera movement..."></textarea>
         <div class="controls">
           <div class="control"><label for="ratio">Aspect ratio</label><select id="ratio"><option>16:9 Landscape</option><option>9:16 Portrait</option><option>1:1 Square</option></select></div>
-          <div class="control" id="durationControl"><label for="duration">Video duration</label><select id="duration"><option value="60">60 seconds</option><option value="30">30 seconds</option><option value="15">15 seconds</option></select></div>
+          <div class="control" id="durationControl" hidden><label for="duration">Video duration</label><select id="duration"><option value="60">60 seconds</option><option value="30">30 seconds</option><option value="15">15 seconds</option></select></div>
           <div class="control"><label for="quality">Quality</label><select id="quality"><option>Standard</option><option>High</option><option>Ultra</option></select></div>
         </div>
-        <div class="generate-row"><span class="cost-note" id="costNote">Estimated cost: <b>200 credits</b></span><button class="generate-btn" id="generateBtn">✦ &nbsp; Generate <span>→</span></button></div>
-        <p class="notice" id="notice" aria-live="polite">Choose Image to try the first live generation engine. Connect the Worker URL before testing.</p><div class="image-result" id="imageResult" hidden><img id="generatedImage" alt="Your generated image"><div class="image-result-actions"><span id="imageMeta">Generated with ZENX AI</span><a id="downloadImage" download="zenx-ai-image.jpg">Download image ↓</a></div></div>
+        <div class="generate-row"><span class="cost-note" id="costNote">Estimated cost: <b>Provider pricing pending</b></span><button class="generate-btn" id="generateBtn">✦ &nbsp; Generate <span>→</span></button></div>
+        <p class="notice" id="notice" aria-live="polite">Image generation engine: FLUX.1 schnell · connect the Cloudflare Worker URL to activate.</p><div class="image-result" id="imageResult" hidden><img id="generatedImage" alt="Your generated image"><div class="image-result-actions"><span id="imageMeta">Generated with ZENX AI</span><a id="downloadImage" download="zenx-ai-image.jpg">Download image ↓</a></div></div>
       </div>
       <div class="trust-row"><span>✦ Text to video</span><span>✦ Image to video</span><span>✦ AI images</span><span>✦ Creator tools</span></div>
     </section>
